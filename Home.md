@@ -1,1 +1,1 @@
-Welcome to the computer-cold-knowledge wiki!
+Welcome to the cold zhihu
